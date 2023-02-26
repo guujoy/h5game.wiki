@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Hungry Shark Arena",
+    "description": "Hungry Shark Arena is a shark battle royale game that takes you on a vicious underwater war for supremacy. Eat other fish and grow to be the biggest shark in this underwater adventure. The last shark standing wins! HUNT and GROW your shark to become the biggest predator in the sea. DASH and KILL other players and stay on top of the food chain. SURVIVE the dangers of a ruthless underwater arena.",
+    "icon": "https://raw.githack.com/wiki/guujoy/h5game/game/hungry-shark-arena/image/icon.webp",
+    "id": 6,
+    "orientation": 0,
+    "packageName": "com.Hungry.Shark.Arena",
+    "pictures": [
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/hungry-shark-arena/image/01.png"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/hungry-shark-arena/image/02.png"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/hungry-shark-arena/image/03.png"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/hungry-shark-arena/image/04.png"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/hungry-shark-arena/image/05.png"
+      }
+    ],
+    "url": "https://raw.githack.com/wiki/guujoy/h5game/game/hungry-shark-arena/index.html",
+    "versionCode": 1,
+    "versionName": "1.0"
+  }
+]
