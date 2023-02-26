@@ -25,6 +25,34 @@
     "versionName": "1.0"
   },
   {
+    "name": "Subway Surfers Tokyo",
+    "description": "A classic endless running game! Run along the subways and try to escape the grumpy Inspector and his dog!\nJoin us, choose your favorite avator and let's have your best running gaming experience ever in Subway Surfers!\n¡ñ Run as fast as possible and try to avoid the train from the opposite direction. \n¡ñ Be careful and make sure the police officer would not catch you. \n¡ñ collect items along the road, keep running, do not stop and enjoy the full HD graphics and amazing sound effects while playing. ",
+    "icon": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-web/image/icon.webp",
+    "id": 15,
+    "orientation": 0,
+    "packageName": "com.Subway.Surfers.Tokyo",
+    "pictures": [
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-web/image/01.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-web/image/02.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-web/image/03.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-web/image/04.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-web/image/05.jpg"
+      }
+    ],
+    "url": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-web/index.html",
+    "versionCode": 1,
+    "versionName": "1.0"
+  },
+  {
     "name": "Crossy Road",
     "description": "Why did the Chicken cross the road?\nWhy did the Pigeon leave THAT there?\nWhy did Specimen 115 abduct that cow?\nWhy did Unihorse eat all that candy?\n\nFEATURES:\n- Collect over 150 retro-styled, pop art inspired characters\n- Cross roads, train tracks, and rivers – endlessly hop forever\n- Dodge traffic in a candy wonderland with the Android Robot\n- Simple, pure, innovative gameplay\n- Free to play",
     "icon": "https://raw.githack.com/wiki/guujoy/h5game/game/crossyroad/image/icon.jpeg",
@@ -45,7 +73,7 @@
         "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/crossyroad/image/202301071504.jpg"
       }
     ],
-    "url": "https://raw.githack.com/wiki/guujoy/h5game/game/crossyroad/index.html",
+    "url": "file:///android_asset/game/crossyroad/index.html",
     "versionCode": 1,
     "versionName": "1.0"
   },
@@ -74,6 +102,34 @@
       }
     ],
     "url": "https://raw.githack.com/wiki/guujoy/h5game/game/daymeat/index.html",
+    "versionCode": 1,
+    "versionName": "1.0"
+  },
+  {
+    "name": "Subway Surfers New Orleans",
+    "description": "Subway Surfers is a classic endless runner game. You play as Jake, who surfs the subways and tries to escape from the grumpy Inspector and his dog. You'll need to dodge trains, trams, obstacles, and more to go as far as you can in this endless running game. Collect coins to unlock power-ups and special gear to help you go further every time in Subway Surfers. Furthermore, coins can be used to unlock different characters and boards. With your keys you can customize the characters and upgrade your hoverboards with special powers. Don't forget to complete the awards, since they give you keys. In 'MyTour' you can collect rewards from completing daily Word Hunts. You can also find missions there. Subway Surfers was created by Kiloo and Sybo in 2012. And till this day it is one of the most popular games online! The map is in New Orleans!",
+    "icon": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-new-orleans/image/icon.jpeg",
+    "id": 16,
+    "orientation": 0,
+    "packageName": "com.Subway.Surfers.New.Orleans",
+    "pictures": [
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-new-orleans/image/202301092101.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-new-orleans/image/202301092102.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-new-orleans/image/202301092103.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-new-orleans/image/202301092104.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-new-orleans/image/202301092105.jpg"
+      }
+    ],
+    "url": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-new-orleans/index.html",
     "versionCode": 1,
     "versionName": "1.0"
   },
@@ -131,6 +187,34 @@
     "versionName": "1.0"
   },
   {
+    "name": "Subway Surfers HongKong",
+    "description": "A classic endless running game! Run along the subways and try to escape the grumpy Inspector and his dog!\nJoin us in HongKong, choose your favorite avator and let's have your best running gaming experience ever in Subway Surfers!\n¡ñ Run as fast as possible and try to avoid the train from the opposite direction. \n¡ñ Be careful and make sure the police officer would not catch you. \n¡ñ collect items along the road, keep running, do not stop and enjoy the full HD graphics and amazing sound effects while playing. ",
+    "icon": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-hongkong/image/icon.webp",
+    "id": 13,
+    "orientation": 0,
+    "packageName": "com.Subway.Surfers.HongKong",
+    "pictures": [
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-hongkong/image/01.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-hongkong/image/02.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-hongkong/image/03.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-hongkong/image/04.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-hongkong/image/05.jpg"
+      }
+    ],
+    "url": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-hongkong/index.html",
+    "versionCode": 1,
+    "versionName": "1.0"
+  },
+  {
     "name": "Lands Of Blight",
     "description": "Lands of Blight is an action adventure game where you take control of a character that automatically attacks every few seconds, and you need to survive the continuous waves of monsters. Simply walk around the area and attack as many monsters as you can while trying to escape their clutch. You will gain experience and level up as you mow down your countless foes, similar to other rogue-lite and role-playing games. And every time you level up, you unlock a random power that will change how you play the game. Choose which power-up you'll receive as it will have consequences. Strategize your hero's development and make sure you only choose the best powers to help you through the night. There are powers like healing, increased attack power, enlarged hit radius, and even exciting spells such as fireball and lightning strike. Make sure you hit the chests to unlock surprising awards! Can you survive until dawn in Lands of Blight?",
     "icon": "https://raw.githack.com/wiki/guujoy/h5game/game/lands-of-blight/image/icon.webp",
@@ -183,6 +267,34 @@
       }
     ],
     "url": "https://raw.githack.com/wiki/guujoy/h5game/game/retro-bowl/index.html",
+    "versionCode": 1,
+    "versionName": "1.0"
+  },
+  {
+    "name": "Subway Surfers Monaco",
+    "description": "Subway Surfers is a classic endless runner game. You play as Jake, who surfs the subways and tries to escape from the grumpy Inspector and his dog. You'll need to dodge trains, trams, obstacles, and more to go as far as you can in this endless running game. Collect coins to unlock power-ups and special gear to help you go further every time in Subway Surfers. Furthermore, coins can be used to unlock different characters and boards. With your keys you can customize the characters and upgrade your hoverboards with special powers. Don't forget to complete the awards, since they give you keys. In 'MyTour' you can collect rewards from completing daily Word Hunts. You can also find missions there. Subway Surfers was created by Kiloo and Sybo in 2012. And till this day it is one of the most popular games online! The map is in Monaco!",
+    "icon": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-monaco/image/icon.jpeg",
+    "id": 14,
+    "orientation": 0,
+    "packageName": "com.Subway.Surfers.Monaco",
+    "pictures": [
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-monaco/image/202301092101.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-monaco/image/202301092102.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-monaco/image/202301092103.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-monaco/image/202301092104.jpg"
+      },
+      {
+        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-monaco/image/202301092105.jpg"
+      }
+    ],
+    "url": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-monaco/index.html",
     "versionCode": 1,
     "versionName": "1.0"
   },
@@ -299,62 +411,6 @@
     "versionName": "1.0"
   },
   {
-    "name": "Subway Surfers HongKong",
-    "description": "A classic endless running game! Run along the subways and try to escape the grumpy Inspector and his dog!\nJoin us in HongKong, choose your favorite avator and let's have your best running gaming experience ever in Subway Surfers!\n¡ñ Run as fast as possible and try to avoid the train from the opposite direction. \n¡ñ Be careful and make sure the police officer would not catch you. \n¡ñ collect items along the road, keep running, do not stop and enjoy the full HD graphics and amazing sound effects while playing. ",
-    "icon": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-hongkong/image/icon.webp",
-    "id": 13,
-    "orientation": 0,
-    "packageName": "com.Subway.Surfers.HongKong",
-    "pictures": [
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-hongkong/image/01.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-hongkong/image/02.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-hongkong/image/03.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-hongkong/image/04.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-hongkong/image/05.jpg"
-      }
-    ],
-    "url": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-hongkong/index.html",
-    "versionCode": 1,
-    "versionName": "1.0"
-  },
-  {
-    "name": "Subway Surfers Monaco",
-    "description": "Subway Surfers is a classic endless runner game. You play as Jake, who surfs the subways and tries to escape from the grumpy Inspector and his dog. You'll need to dodge trains, trams, obstacles, and more to go as far as you can in this endless running game. Collect coins to unlock power-ups and special gear to help you go further every time in Subway Surfers. Furthermore, coins can be used to unlock different characters and boards. With your keys you can customize the characters and upgrade your hoverboards with special powers. Don't forget to complete the awards, since they give you keys. In 'MyTour' you can collect rewards from completing daily Word Hunts. You can also find missions there. Subway Surfers was created by Kiloo and Sybo in 2012. And till this day it is one of the most popular games online! The map is in Monaco!",
-    "icon": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-monaco/image/icon.jpeg",
-    "id": 14,
-    "orientation": 0,
-    "packageName": "com.Subway.Surfers.Monaco",
-    "pictures": [
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-monaco/image/202301092101.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-monaco/image/202301092102.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-monaco/image/202301092103.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-monaco/image/202301092104.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-monaco/image/202301092105.jpg"
-      }
-    ],
-    "url": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-monaco/index.html",
-    "versionCode": 1,
-    "versionName": "1.0"
-  },
-  {
     "name": "Subway Surfers Mumbai",
     "description": "A classic endless running game! Run along the subways and try to escape the grumpy Inspector and his dog!\nJoin us in Mumbai, choose your favorite avator and let's have your best running gaming experience ever in Subway Surfers!\n¡ñ Run as fast as possible and try to avoid the train from the opposite direction. \n¡ñ Be careful and make sure the police officer would not catch you. \n¡ñ collect items along the road, keep running, do not stop and enjoy the full HD graphics and amazing sound effects while playing. ",
     "icon": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-mumbai/image/icon.webp",
@@ -379,34 +435,6 @@
       }
     ],
     "url": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-mumbai/index.html",
-    "versionCode": 1,
-    "versionName": "1.0"
-  },
-  {
-    "name": "Subway Surfers New Orleans",
-    "description": "Subway Surfers is a classic endless runner game. You play as Jake, who surfs the subways and tries to escape from the grumpy Inspector and his dog. You'll need to dodge trains, trams, obstacles, and more to go as far as you can in this endless running game. Collect coins to unlock power-ups and special gear to help you go further every time in Subway Surfers. Furthermore, coins can be used to unlock different characters and boards. With your keys you can customize the characters and upgrade your hoverboards with special powers. Don't forget to complete the awards, since they give you keys. In 'MyTour' you can collect rewards from completing daily Word Hunts. You can also find missions there. Subway Surfers was created by Kiloo and Sybo in 2012. And till this day it is one of the most popular games online! The map is in New Orleans!",
-    "icon": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-new-orleans/image/icon.jpeg",
-    "id": 16,
-    "orientation": 0,
-    "packageName": "com.Subway.Surfers.New.Orleans",
-    "pictures": [
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-new-orleans/image/202301092101.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-new-orleans/image/202301092102.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-new-orleans/image/202301092103.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-new-orleans/image/202301092104.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-new-orleans/image/202301092105.jpg"
-      }
-    ],
-    "url": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-new-orleans/index.html",
     "versionCode": 1,
     "versionName": "1.0"
   },
@@ -463,34 +491,6 @@
       }
     ],
     "url": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-venice/index.html",
-    "versionCode": 1,
-    "versionName": "1.0"
-  },
-  {
-    "name": "Subway Surfers Tokyo",
-    "description": "A classic endless running game! Run along the subways and try to escape the grumpy Inspector and his dog!\nJoin us, choose your favorite avator and let's have your best running gaming experience ever in Subway Surfers!\n¡ñ Run as fast as possible and try to avoid the train from the opposite direction. \n¡ñ Be careful and make sure the police officer would not catch you. \n¡ñ collect items along the road, keep running, do not stop and enjoy the full HD graphics and amazing sound effects while playing. ",
-    "icon": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-web/image/icon.webp",
-    "id": 15,
-    "orientation": 0,
-    "packageName": "com.Subway.Surfers.Tokyo",
-    "pictures": [
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-web/image/01.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-web/image/02.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-web/image/03.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-web/image/04.jpg"
-      },
-      {
-        "imageUrl": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-web/image/05.jpg"
-      }
-    ],
-    "url": "https://raw.githack.com/wiki/guujoy/h5game/game/subway-surfers-web/index.html",
     "versionCode": 1,
     "versionName": "1.0"
   }

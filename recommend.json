@@ -1,10 +1,10 @@
 [
   {
     "name": "Pastime Games - Casual game platform",
-    "version_name": "2023022512",
-    "version_code": 2023022512,
+    "version_name": "1.0",
+    "version_code": 2023022517,
     "package_name": "com.senior.pastime.casual",
-    "icon": "https://raw.githubusercontent.com/guujoy/toca_wallpaper/main/app_icon/com.bocatoca.wallpaper.toca.png",
-    "desc": "The Amazing Wallpaper"
+    "icon": "http://raw.githack.com/wiki/guujoy/h5game/recommend/com.senior.pastime.casual.png",
+    "desc": "The Amazing H5 game box, U can find and play!"
   }
 ]
